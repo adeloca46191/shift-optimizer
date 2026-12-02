@@ -1,0 +1,12 @@
+[project]
+name = "shift-optimizer"
+version = "0.1.0"
+description = "Generador de cuadrantes de turnos con optimización (MILP)"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy>=1.9", "pydantic>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
